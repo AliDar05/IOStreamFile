@@ -1,0 +1,5 @@
+Kipas Angin;8500000.0;10
+Lampu Tidur 3D;1500000.0;25
+Televisi;3500000.0;15
+Keripik;3500.0;100
+Ale-Ale;1000.0;200
